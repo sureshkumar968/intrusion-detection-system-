@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data (download separately)
+*.pcap.csv
+
+# OS
+.DS_Store
+Thumbs.db
